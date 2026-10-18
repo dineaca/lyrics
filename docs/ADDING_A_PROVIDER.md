@@ -52,12 +52,12 @@ Add your module to **two** files:
 include(":yourprovider")
 ```
 
-**`../settings.gradle.kts`** (in the main ArchiveTune repo, on the `feat/lyrics-submodule` branch):
+**`../settings.gradle.kts`** (in the main MaxTune repo, on the `feat/lyrics-submodule` branch):
 ```kotlin
 include(":lyrics:yourprovider")
 ```
 
-**`../app/build.gradle.kts`** (in the main ArchiveTune repo):
+**`../app/build.gradle.kts`** (in the main MaxTune repo):
 ```kotlin
 implementation(project(":lyrics:yourprovider"))
 ```
@@ -214,4 +214,4 @@ Add unit tests under `src/test/kotlin/`. Run them with:
 1. Commit your changes to a feature branch on your fork
 2. Open a pull request using the PR template
 3. The PR will be reviewed and, if accepted, merged into `main`
-4. Once merged, the main ArchiveTune repo's submodule reference will be updated
+4. Once merged, the main MaxTune repo's submodule reference will be updated

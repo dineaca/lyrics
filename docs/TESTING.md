@@ -85,4 +85,4 @@ class MyProviderTest {
 
 ### CI
 
-Tests run automatically on every PR via GitHub Actions. The CI configuration mirrors the parent ArchiveTune project's JVM test setup.
+Tests run automatically on every PR via GitHub Actions. The CI configuration mirrors the parent MaxTune project's JVM test setup.

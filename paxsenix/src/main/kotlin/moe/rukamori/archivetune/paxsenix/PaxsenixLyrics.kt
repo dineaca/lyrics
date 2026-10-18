@@ -41,7 +41,7 @@ object PaxsenixLyrics {
     @Volatile
     private var apiKey: String = ""
 
-    var userAgent: String = "ArchiveTune"
+    var userAgent: String = "MaxTune"
         private set
 
     fun setUserAgent(
