@@ -5,7 +5,7 @@
   <p align="center">
     <strong>Multi-provider lyrics fetching library.</strong>
     <br />
-    <em>Standalone lyrics modules powering <a href="https://github.com/dineaca/MaxTune">MaxTune</a> — a high-performance, privacy-focused YouTube Music client for Android.</em>
+    <em>Standalone lyrics modules powering <a href="https://github.com/dineaca/MaxTune">MaxTune</a> — a reliable, thoughtfully polished YouTube Music client for Android, built to your taste.</em>
   </p>
 
   <p align="center">
